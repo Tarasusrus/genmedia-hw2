@@ -1,0 +1,93 @@
+{
+  "image-0.png": [
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "The balloons are not clearly tied to the fence. Their strings trail down behind the bicycle's seat/rear wheel, so they read as attached to the bike itself rather than tied to the fence behind it. The brief requires 'balloons tied to a fence'.",
+        "Everything else checks out: one red bicycle, a big red bow at the handlebars, a green lawn, sunny mood, children's-book style, and no people, faces, text, letters, or logos are visible."
+      ],
+      "fix": "Regenerate with the balloons clearly tied to the fence behind the bicycle: e.g., \"a bunch of colorful balloons tied with strings to the white picket fence behind a red bicycle with a big red bow on its handlebars, standing on a sunny green lawn, whimsical children's book illustration style, no people, no text\". Make sure the balloon strings visibly attach to the fence pickets (or a fence post), not to the bicycle, and keep all other elements \u2014 single red bike, bow on handlebars, green lawn, fence \u2014 unchanged."
+    },
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "The balloons are not tied to the fence \u2014 their strings converge at the rear of the bicycle (near the seat/rear wheel), so they read as tied to the bike itself rather than to the fence behind it, which the brief explicitly requires."
+      ],
+      "fix": "Regenerate with the balloons clearly tied to the fence behind the bicycle, not to the bike. Add to the prompt: \"a bunch of colorful balloons tied with strings to the white picket fence posts behind the bicycle, strings visibly knotted around the fence pickets, no balloons attached to the bicycle.\" Keep everything else \u2014 the single red bicycle with the big bow on its handlebars, the green lawn, and the sunny whimsical children's-book style."
+    },
+    {
+      "verdict": "PASS",
+      "problems": [],
+      "fix": ""
+    }
+  ],
+  "image-1.png": [
+    {
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "N/A"
+    },
+    {
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "The image satisfies the brief: one red children's bicycle stands on a green lawn; a large red bow is tied on at the handlebars with ribbons draping down; a white picket fence runs behind the bicycle with a cluster of colorful balloons tied to it by strings; the scene is a bright, sunny morning rendered in whimsical watercolor children's-book style. No people or faces, no readable text, and no brand logos are present."
+    },
+    {
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "The image matches the brief: a single red bicycle in whimsical children's-book watercolor style stands on a bright green lawn, with a large red gift bow tied at its handlebars, and a cluster of colorful balloons tied with visible strings to a white picket fence behind it under a sunny blue sky. No people, faces, text, letters, or logos appear."
+    }
+  ],
+  "image-2.png": [
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "Missing must-show element: there is no big bow on the bicycle's handlebars. The handlebars only have plain brown grips, and no ribbon or bow is visible anywhere on the bike.",
+        "Borderline must-show element: the balloon strings end in loose curly ribbons on the grass rather than being clearly tied to the fence, so the 'balloons tied to a fence' requirement is only weakly conveyed."
+      ],
+      "fix": "Add a large, clearly visible ribbon bow tied around the bicycle's handlebars \u2014 a big whimsical red-and-white (or gold) bow with wide loops and trailing ribbon ends so it reads instantly at a glance. Also tie the balloon strings visibly around one or two fence pickets (loops/knots on the wood) so the \"balloons tied to a fence\" detail is unmistakable rather than the ribbons lying loose on the grass. Keep everything else: the red bicycle, green lawn, sunny morning light, confetti, and children's-book illustration style."
+    },
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "Missing required element: the bicycle's handlebars have no big bow \u2014 the handlebars are plain brown, so 'a big bow on its handlebars' is not satisfied."
+      ],
+      "fix": "Add the bow explicitly to the image prompt: \"a big red-and-white gift bow tied to the bicycle's handlebars\" (or \"a large golden ribbon bow wrapped around the handlebars\"). Keep everything else \u2014 red bicycle, green lawn, balloons tied to the wooden fence, sunny morning, whimsical children's-book style \u2014 unchanged, and continue to specify \"no people, no text, no logos.\""
+    },
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "Missing must-show element: there is no big bow on the bicycle's handlebars \u2014 the handlebars only have plain brown grips, so the required bow is completely absent.",
+        "Possible must-not-show violation: there appear to be small white letter-like markings on the red chain guard of the bicycle, which could read as text/a brand name \u2014 the brief forbids readable text, letters, and logos."
+      ],
+      "fix": "Regenerate the image. Keep the current scene (red bicycle on a green lawn, sunny morning, colorful balloons tied to the wooden fence, whimsical children's-book style) but explicitly add: \"a large festive ribbon bow tied onto the bicycle's handlebars, big and clearly visible\". Also add negative-style instructions: \"no text, no letters, no words, no logos, no brand markings anywhere, plain unadorned chain guard and frame\"."
+    }
+  ],
+  "image-3.png": [
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "Missing 'big bow on handlebars': there is no gift/ribbon bow on the bicycle's handlebars \u2014 only balloon strings attach near the frame, so the signature birthday bow is absent.",
+        "Balloons are tied to the bicycle, not to the fence: the brief requires 'balloons tied to a fence behind it', but the balloon strings run to the bike itself and the balloons float beside/above it."
+      ],
+      "fix": "Regenerate keeping the same scene (red bicycle on green lawn in front of a white picket fence, sunny morning, children's-book style) but with two changes: 1) remove the balloons from the bicycle and instead tie a bunch of colorful balloons by their strings to the white picket fence behind the bike; 2) add a large decorative gift ribbon bow tied prominently to the bicycle's handlebars. Keep the scene free of any people, faces, text, or logos."
+    },
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "Missing must-show element: there is no big bow on the bicycle's handlebars \u2014 the handlebars are bare.",
+        "Balloons are not tied to the fence: the balloon strings converge at the bicycle (near the handlebar/front area), while the fence behind is empty and unadorned. The brief requires the balloons tied to the fence behind the bike.",
+        "Minor framing issue: only a small red balloon cluster sits far left; as tied to the bike it also makes the scene read as the bike carrying the balloons rather than the fence being decorated."
+      ],
+      "fix": "Regenerate the image with an explicit prompt such as: \"Whimsical children's-book style illustration, a bright red bicycle with a large red gift bow tied on its handlebars, standing on a lush green lawn on a sunny morning; a bunch of colorful balloons tied with strings to the white picket fence posts behind the bicycle (balloons clearly attached to the fence, not the bike); no people, no faces, no text, no logos.\" Emphasize (1) the big bow on the handlebars as a focal gift detail and (2) balloon strings visibly knotted to fence posts/rails."
+    },
+    {
+      "verdict": "RETRY",
+      "problems": [
+        "The balloons are not tied to the fence behind the bicycle \u2014 they are floating above/tied toward the bicycle itself, with their strings converging on the bike rather than on the white picket fence.",
+        "The big bow on the handlebars is not clearly visible; the red loop shape near the handlebars reads as ambiguous frame/ribbon and could easily be mistaken for part of the bicycle rather than a distinct gift bow."
+      ],
+      "fix": "Regenerate with a clearer separation of elements: \"A red children's bicycle standing on a green lawn on a sunny morning, with a large red gift bow clearly tied onto its handlebars. Behind the bicycle, a white picket fence with a bunch of colorful balloons tied to the fence posts (not to the bicycle). Whimsical children's-book illustration style, no people, no text.\""
+    }
+  ]
+}

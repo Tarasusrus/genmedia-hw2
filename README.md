@@ -17,6 +17,14 @@ Homework for module 2 of the DataTalks.Club course "Production AI Agents for Gen
 | 5 | 15 / 15 | 5 runs × 3 images, every verdict matched |
 | 6 | 2 reviews | With `max_batches=1`, both are RETRY and no clips are produced |
 
+## Extra: the judge on my own keyframes
+
+`judge_bike.py` runs the same image judge 3 times on each of the 4 keyframes the Job made for Leo's card. The results are in `judge_bike.json`.
+
+![judge verdicts](judge-grid.png)
+
+The judge caught the missing bow on frames 3 and 4 every time. It never noticed the two seats and the second bike on frame 3, although the brief says "one red bicycle". On frame 1 the same image got RETRY, RETRY, PASS.
+
 ## Run
 
 ```bash
